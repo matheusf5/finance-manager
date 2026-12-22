@@ -1,0 +1,11 @@
+# Arquivos compilados
+bin/
+*.class
+
+# Configuracoes do Eclipse
+.classpath
+.project
+.settings/
+
+# Arquivos sensiveis
+.env
